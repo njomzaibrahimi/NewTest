@@ -1,7 +1,8 @@
 /* eslint-disable func-names */
 import { Given, Then } from "@cucumber/cucumber";
 import { expect } from "@playwright/test";
-import { MainPage } from "playwright/tests/pages/MainPage/MainPage";
+
+import { MainPage } from "@/pages/MainPage/MainPage";
 
 Given("User navigates to the Dashboaord main page", async function () {
   const mainPage: MainPage = new MainPage(this.page);

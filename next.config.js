@@ -1,3 +1,5 @@
+const path = require("path");
+
 const isSpa = process.env.RENDERING === "spa";
 
 const withBundleAnalyzer = require("@next/bundle-analyzer")({
@@ -14,6 +16,7 @@ if (!isSpa && !!process.env.NEXT_IMAGE_REMOTE_PATTERNS) {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  outputFileTracingRoot: path.join(__dirname),
   /**
    * @see https://nextjs.org/docs/api-reference/next.config.js/configuring-the-build-id
    * @returns {Promise<string>}
